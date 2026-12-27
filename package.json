@@ -1,0 +1,13 @@
+{
+  "name": "golden-ds-platform",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/web", "apps/api", "packages/shared"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@golden-ds/web",
+    "dev:api": "npm run dev --workspace=@golden-ds/api",
+    "build": "npm run build --workspace=@golden-ds/shared && npm run build --workspace=@golden-ds/api && npm run build --workspace=@golden-ds/web",
+    "typecheck": "npm run typecheck --workspace=@golden-ds/shared && npm run typecheck --workspace=@golden-ds/api && npm run typecheck --workspace=@golden-ds/web"
+  },
+  "engines": { "node": ">=20" }
+}
